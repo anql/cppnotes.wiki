@@ -1,3 +1,3 @@
 - [高效函数-（efficient functions）](高效函数-（efficient--functions）)
 - [编程陷阱（trap）](编程陷阱（trap）)
-- [分享汇总（favorites notes）](分享汇总（favorites-notes）)
+- [技术分享整理（favorites）](技术分享整理)
