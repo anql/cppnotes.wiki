@@ -1,4 +1,5 @@
-```
+### 字母大写转换
+``` C++
 void fast_to_upper(const char *src, char *dest, size_t len) {
     size_t i = 0;
     const uint64_t *src_data = (const uint64_t*) src;
@@ -28,15 +29,14 @@ void fast_to_upper(const char *src, char *dest, size_t len) {
 }
 ```
 
-```
-
+### 取绝对值
+``` C++
 int abs(int x) {
-int s[] = {-x, x};
-return s[x > 0];
+    int s[] = {-x, x};
+    return s[x > 0];
 }
 
-
 int abs(int x) {
-return (x ^ (x >> 31)) - (x >> 31);
+    return (x ^ (x >> 31)) - (x >> 31);
 }
 ```
