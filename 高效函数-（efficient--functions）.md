@@ -1,4 +1,4 @@
-### 字母大写转换
+### 1.字母大写转换
 ``` C++
 void fast_to_upper(const char *src, char *dest, size_t len) {
     size_t i = 0;
@@ -29,7 +29,7 @@ void fast_to_upper(const char *src, char *dest, size_t len) {
 }
 ```
 
-### 取绝对值
+### 2.取绝对值
 ``` C++
 int abs(int x) {
     int s[] = {-x, x};
