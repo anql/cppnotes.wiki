@@ -12,7 +12,7 @@
 - [Skip List（跳跃表）原理详解与实现](http://dsqiu.iteye.com/blog/1705530)
 - [非阻塞同步算法与CAS(Compare and Swap)无锁算法](http://www.cnblogs.com/Mainz/p/3546347.html)
 
-### 开源项目 （OPEN SOURCE）
+### 开源项目
 - [github上c++流行趋势] (https://github.com/trending/cpp) 常上去看看 能发现不少干货（各种语言趋势都有）
 - [iksemel] (https://github.com/meduketto/iksemel)
 原来是很早的基于 XMPP 的一个 IM 引擎，主要是解析XML，该代码的解析不错，自带内存管理，还有一些公共的 Base64 MD5 SHA1 的实现，可以说麻雀虽小，内容很多 
