@@ -5,7 +5,6 @@ float f = (float)d;
 double d2 = f;
 bool b = d == d2;
 
-
 double d = 0.6;
 float f = (float)d;
 double d2 = f;
