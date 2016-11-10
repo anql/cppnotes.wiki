@@ -1,1 +1,1 @@
-Welcome to the cppnotes wiki!
+[编程陷阱（trap）](编程陷阱（trap）)
