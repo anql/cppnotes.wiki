@@ -22,3 +22,13 @@ int main(void) {
     printf(“%d”, p[0] ) ;  
 }
 ```
+
+### 3. [char* 和 const char*](http://blog.chinaunix.net/uid-23629988-id-3064438.html )
+```C++
+void foo(const char **p) {
+
+}
+void test(char **p) {
+    foo(p);
+}
+```
