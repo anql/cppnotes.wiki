@@ -24,3 +24,5 @@
 原来是很早的基于 XMPP 的一个 IM 引擎，主要是解析XML，该代码的解析不错，自带内存管理，还有一些公共的 Base64 MD5 SHA1 的实现，可以说麻雀虽小，内容很多 
 
 - [“火柴棍式”程序员面试题](http://coolshell.cn/articles/3961.html)
+- [github上c++流行趋势 常上去看看 能发现不少干货（各种语言趋势都有）] (https://github.com/trending/cpp)
+- [Linux C++程序进行性能分析工具gprof使用入门](http://blog.csdn.net/garfier/article/details/12489953)
