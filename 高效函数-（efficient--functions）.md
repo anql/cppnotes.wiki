@@ -40,3 +40,23 @@ int abs(int x) {
     return (x ^ (x >> 31)) - (x >> 31);
 }
 ```
+
+### 3.swap
+```C++
+void swap(int& x, int& y) {
+    x = x ^ y;
+    y = x ^ y;
+    x = x ^ y;
+}
+ 
+void swap(int& x, int& y) {
+    x ^= y ^= x ^= y;
+}
+```
+
+### 4.判斷一個整數是不是 2 的次方
+```C++
+bool ispow2(int n) {
+    return (n & -n) == n;
+}
+```
