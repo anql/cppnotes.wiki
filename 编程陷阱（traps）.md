@@ -34,8 +34,10 @@ void test(char **p) {
 ```
 
 ### 4.sizeof
+```
 C语言: sizeof('a') = 4
 C++语言:sizeof('a') = 1
+```
 
 ### 5.未定义行为
 ```C++
