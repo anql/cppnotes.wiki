@@ -22,6 +22,7 @@
 原来是很早的基于 XMPP 的一个 IM 引擎，主要是解析XML，该代码的解析不错，自带内存管理，还有一些公共的 Base64 MD5 SHA1 的实现，可以说麻雀虽小，内容很多 
 - [blink gc](https://github.com/weolar/blinkgc)是一个有趣的组件，从blink/chromium里抽离出来。blink gc能让C++拥有java一样的垃圾回收机制
 - [awesome-cpp](https://github.com/fffaraz/awesome-cpp)A curated list of awesome C/C++ frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
+- [awesome-mac]This repo is a collection of awesome Mac applications and tools for developers and designers.(https://github.com/anql/awesome-mac)
 
 ### 特殊语法
 - [C++ explicit关键字详解](http://www.cnblogs.com/ymy124/p/3632634.html)
