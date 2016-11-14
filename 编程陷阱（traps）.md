@@ -32,3 +32,20 @@ void test(char **p) {
     foo(p);
 }
 ```
+
+### 4.sizeof
+C语言: sizeof('a') = 4
+C++语言:sizeof('a') = 1
+
+### 5.未定义行为
+```C++
+#include <stdio.h>
+
+int main(void) {
+    int x = 10;
+    while (0 <---- x) {
+        printf("%d ", x);
+    }
+    return 0;
+}
+```
