@@ -1,4 +1,4 @@
-- [高效函数-（efficient functions）](高效函数-（efficient--functions）)
-- [编程陷阱（traps）](编程陷阱（traps）)
-- [技术分享整理](技术分享整理)
-- [好书推荐](好书推荐)
+- [高效函数-（efficient functions）](efficient_functions)
+- [编程陷阱（traps）](traps)
+- [技术分享整理](favorites)
+- [好书推荐](books)
