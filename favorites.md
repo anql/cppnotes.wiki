@@ -15,6 +15,7 @@
 - [从 Auto Layout 的布局算法谈性能](https://segmentfault.com/a/1190000006783038)
 - [4 张 GIF 图帮助你理解二叉树搜索算法](http://www.techug.com/binary-search-tree)
 - [各种二进制计算](http://acm.nudt.edu.cn/~twcourse/BitwiseOperation.html)
+- [Trie树（字典树）详解及其应用](http://blog.csdn.net/hackbuteer1/article/details/7964147)
 
 ### 开源项目
 - [github上c++流行趋势] (https://github.com/trending/cpp) 常上去看看 能发现不少干货（各种语言趋势都有）
