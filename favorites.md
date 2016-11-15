@@ -2,6 +2,7 @@
 - [使用 gperf 实现高效的 C/C++ 命令行处理](http://www.ibm.com/developerworks/cn/linux/l-gperf.html)
 - [Linux C++程序进行性能分析工具gprof使用入门](http://blog.csdn.net/garfier/article/details/12489953)
 - [COMPILE AND EXECUTE C++ ONLINE](http://www.tutorialspoint.com/compile_cpp11_online.php)
+- [gcc 优化选项] (https://gcc.gnu.org/onlinedocs/gcc-3.4.6/gcc/Optimize-Options.html#Optimize-Options)
 
 ### 多线程
 - [C/C++ -- 编程中的内存屏障(Memory Barriers) (1)](http://blog.csdn.net/gugemichael/article/details/8207519)
