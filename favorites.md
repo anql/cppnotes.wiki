@@ -30,6 +30,7 @@
 - [C++ 中的 typedef ](http://blog.csdn.net/ameyume/article/details/6326278)
 - [Step By Step(C++模板目录)](http://www.cnblogs.com/stephen-liu74/archive/2012/09/12/2639736.html)
 - [浅析C语言的一个关键字——register](http://blog.csdn.net/21aspnet/article/details/257511)
+- [C++11 新特性：显式 override 和 final](https://www.devbean.net/2012/05/cpp11-override-final/)
 
 ### 设计模式
 - [设计模式 专栏](http://blog.csdn.net/column/details/pattern.html)
