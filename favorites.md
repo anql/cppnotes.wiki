@@ -18,6 +18,9 @@
 - [各种二进制计算](http://acm.nudt.edu.cn/~twcourse/BitwiseOperation.html)
 - [Trie树（字典树）详解及其应用](http://blog.csdn.net/hackbuteer1/article/details/7964147)
 
+### 人工智能
+- [这是一个用c/c++语言编写的贪吃蛇游戏的人工智能。] (https://github.com/stevennL/Snake-AI)
+
 ### 开源项目
 - [github上c++流行趋势] (https://github.com/trending/cpp) 常上去看看 能发现不少干货（各种语言趋势都有）
 - [iksemel] (https://github.com/meduketto/iksemel)
@@ -25,6 +28,7 @@
 - [blink gc](https://github.com/weolar/blinkgc)是一个有趣的组件，从blink/chromium里抽离出来。blink gc能让C++拥有java一样的垃圾回收机制
 - [awesome-cpp](https://github.com/fffaraz/awesome-cpp)A curated list of awesome C/C++ frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
 - [awesome-mac](https://github.com/anql/awesome-mac)This repo is a collection of awesome Mac applications and tools for developers and designers.
+
 
 ### 特殊语法
 - [C++ explicit关键字详解](http://www.cnblogs.com/ymy124/p/3632634.html)
