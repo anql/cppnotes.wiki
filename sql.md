@@ -1,0 +1,1 @@
+[Improve INSERT-per-second performance of SQLite?] (http://stackoverflow.com/questions/1711631/improve-insert-per-second-performance-of-sqlite)
