@@ -18,3 +18,6 @@ IDA is a Windows, Linux or Mac OS X hosted multi-processor disassembler and debu
 An executive summary is provided for the non-technical user.
 
 ***
+更多参考：
+[【转载】 如何使用arm-linux-androideabi-addr2line 查看函数名](http://blog.sina.com.cn/s/blog_5674d1880101gvmj.html)
+[How to use addr2line in Android](http://stackoverflow.com/questions/5314036/how-to-use-addr2line-in-android)
