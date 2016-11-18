@@ -21,6 +21,7 @@
 ### 人工智能
 - [这是一个用c/c++语言编写的贪吃蛇游戏的人工智能。] (https://github.com/stevennL/Snake-AI)
 - [最牛逼的开源机器学习框架，你知道几个](http://www.jianshu.com/p/06567707c066)
+- [我爱机器学习](https://www.52ml.net/)
 
 ### 开源项目
 - [github上c++流行趋势] (https://github.com/trending/cpp) 常上去看看 能发现不少干货（各种语言趋势都有）
