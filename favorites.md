@@ -48,6 +48,9 @@
 - [Android JNI局部引用表溢出：local reference table overflow (max=512)](http://blog.csdn.net/xyang81/article/details/44873769)
 - [JNI 引用问题梳理](http://ju.outofmemory.cn/entry/224516)
 
+### QT
+- [在Mac系统下发布Qt程序详细教程](http://www.embed-net.com/thread-121-1-1.html )
+
 ### 面试题
 - [“火柴棍式”程序员面试题](http://coolshell.cn/articles/3961.html)
 - [6个变态的C语言Hello World程序](http://coolshell.cn/articles/914.html)
