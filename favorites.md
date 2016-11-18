@@ -43,7 +43,7 @@
 ### 设计模式
 - [设计模式 专栏](http://blog.csdn.net/column/details/pattern.html)
 
-### 奇巧淫技
+### 奇门遁甲
 - [如何加密/混乱C源代码](http://coolshell.cn/articles/933.html)
 
 ### JNI
