@@ -17,6 +17,7 @@
 - [4 张 GIF 图帮助你理解二叉树搜索算法](http://www.techug.com/binary-search-tree)
 - [各种二进制计算](http://acm.nudt.edu.cn/~twcourse/BitwiseOperation.html)
 - [Trie树（字典树）详解及其应用](http://blog.csdn.net/hackbuteer1/article/details/7964147)
+- [稀疏矩阵] (https://zh.wikipedia.org/zh-hans/%E7%A8%80%E7%96%8F%E7%9F%A9%E9%98%B5)
 
 ### 人工智能
 - [这是一个用c/c++语言编写的贪吃蛇游戏的人工智能。] (https://github.com/stevennL/Snake-AI)
