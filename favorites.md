@@ -47,12 +47,18 @@
 ### 奇门遁甲
 - [如何加密/混乱C源代码](http://coolshell.cn/articles/933.html)
 - [Document/Layout Analysis for OCR](https://abbyy.technology/en:features:ocr:document_analysis)
+
 ### JNI
 - [Android JNI局部引用表溢出：local reference table overflow (max=512)](http://blog.csdn.net/xyang81/article/details/44873769)
 - [JNI 引用问题梳理](http://ju.outofmemory.cn/entry/224516)
 
 ### QT
 - [在Mac系统下发布Qt程序详细教程](http://www.embed-net.com/thread-121-1-1.html )
+
+### 汇编
+- [Say hello to x86_64 Assembly [part 3]](https://0xax.github.io/asm_3/)
+- [
+Understanding C by learning assembly](https://www.recurse.com/blog/7-understanding-c-by-learning-assembly)
 
 ### 面试题
 - [“火柴棍式”程序员面试题](http://coolshell.cn/articles/3961.html)
