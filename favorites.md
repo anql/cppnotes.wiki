@@ -18,6 +18,9 @@
 - [各种二进制计算](http://acm.nudt.edu.cn/~twcourse/BitwiseOperation.html)
 - [Trie树（字典树）详解及其应用](http://blog.csdn.net/hackbuteer1/article/details/7964147)
 - [稀疏矩阵] (https://zh.wikipedia.org/zh-hans/%E7%A8%80%E7%96%8F%E7%9F%A9%E9%98%B5)
+- [Morris Traversal方法遍历二叉树（非递归，不用栈，O(1)空间）](
+http://www.cnblogs.com/AnnieKim/archive/2013/06/15/MorrisTraversal.html)
+- [bind原理图释](http://www.cnblogs.com/xusd-null/p/3698969.html)
 
 ### 人工智能
 - [这是一个用c/c++语言编写的贪吃蛇游戏的人工智能。] (https://github.com/stevennL/Snake-AI)
