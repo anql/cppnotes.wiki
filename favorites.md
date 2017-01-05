@@ -21,6 +21,7 @@
 - [Morris Traversal方法遍历二叉树（非递归，不用栈，O(1)空间）](
 http://www.cnblogs.com/AnnieKim/archive/2013/06/15/MorrisTraversal.html)
 - [bind原理图释](http://www.cnblogs.com/xusd-null/p/3698969.html)
+- [尾递归](http://baike.baidu.com/link?url=VuTOIMvk-wjrbbEoip37vlgg0szrlh8988az6E_CoBVCanxS4TmYuE1kcJOLq5LbONRm86Msn_vWbP3FNH6xaELqHjCVTgoVdFDzNmdBVnRvdlkFZxqrV73OyilDXxM6)
 
 ### 人工智能
 - [这是一个用c/c++语言编写的贪吃蛇游戏的人工智能。] (https://github.com/stevennL/Snake-AI)
