@@ -51,6 +51,7 @@ http://www.cnblogs.com/AnnieKim/archive/2013/06/15/MorrisTraversal.html)
 ### 奇门遁甲
 - [如何加密/混乱C源代码](http://coolshell.cn/articles/933.html)
 - [Document/Layout Analysis for OCR](https://abbyy.technology/en:features:ocr:document_analysis)
+- [Simpleperf Introduction](https://android.googlesource.com/platform/system/extras/+/master/simpleperf/README.md)
 
 ### JNI
 - [Android JNI局部引用表溢出：local reference table overflow (max=512)](http://blog.csdn.net/xyang81/article/details/44873769)
