@@ -3,6 +3,7 @@
 - [Linux C++程序进行性能分析工具gprof使用入门](http://blog.csdn.net/garfier/article/details/12489953)
 - [COMPILE AND EXECUTE C++ ONLINE](http://www.tutorialspoint.com/compile_cpp11_online.php)
 - [gcc 优化选项] (https://gcc.gnu.org/onlinedocs/gcc-3.4.6/gcc/Optimize-Options.html#Optimize-Options)
+- [创建一门新的编程语言-Flex&Bison教程-（2）-加减乘除](http://blog.csdn.net/wxdao/article/details/16368811)
 
 ### 多线程
 - [C/C++ -- 编程中的内存屏障(Memory Barriers) (1)](http://blog.csdn.net/gugemichael/article/details/8207519)
