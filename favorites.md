@@ -83,4 +83,5 @@ Understanding C by learning assembly](https://www.recurse.com/blog/7-understandi
 - [ICU - International Components for Unicode](http://site.icu-project.org/)
 - [Tengwar](https://en.wikipedia.org/wiki/Tengwar)
 - [Klingon alphabets](https://en.wikipedia.org/wiki/Klingon_alphabets)
+- [Android ICS 4.0 NDK NewStringUTF is crashing down the App](http://stackoverflow.com/questions/12127817/android-ics-4-0-ndk-newstringutf-is-crashing-down-the-app)
 
