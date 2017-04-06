@@ -85,3 +85,5 @@ Understanding C by learning assembly](https://www.recurse.com/blog/7-understandi
 - [Klingon alphabets](https://en.wikipedia.org/wiki/Klingon_alphabets)
 - [Android ICS 4.0 NDK NewStringUTF is crashing down the App](http://stackoverflow.com/questions/12127817/android-ics-4-0-ndk-newstringutf-is-crashing-down-the-app)
 
+### 加密技术
+[那些年我们一起守护的“密”](http://www.freebuf.com/articles/database/130521.html)
