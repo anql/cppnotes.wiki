@@ -72,7 +72,7 @@ Understanding C by learning assembly](https://www.recurse.com/blog/7-understandi
 
 ### Unicode 知识
 - [由Emoji表情发现的JNI GetStringUTFChars()隐藏的问题](http://www.jianshu.com/p/f604a4224098)
-- [Getting true UTF-8 characters in Java JNI] (http://stackoverflow.com/questions/32205446/getting-true-utf-8-characters-in-java-jni)
+- [Getting true UTF-8 characters in Java JNI](http://stackoverflow.com/questions/32205446/getting-true-utf-8-characters-in-java-jni)
 - [CESU-8](https://en.wikipedia.org/wiki/CESU-8)
 - [UTF-8](https://en.wikipedia.org/wiki/UTF-8)
 - [Emoji Unicode Tables](https://apps.timwhitlock.info/emoji/tables/unicode)
