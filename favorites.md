@@ -69,3 +69,18 @@ Understanding C by learning assembly](https://www.recurse.com/blog/7-understandi
 ### 面试题
 - [“火柴棍式”程序员面试题](http://coolshell.cn/articles/3961.html)
 - [6个变态的C语言Hello World程序](http://coolshell.cn/articles/914.html)
+
+### Unicode 知识
+- [由Emoji表情发现的JNI GetStringUTFChars()隐藏的问题](http://www.jianshu.com/p/f604a4224098)
+- [Getting true UTF-8 characters in Java JNI] (http://stackoverflow.com/questions/32205446/getting-true-utf-8-characters-in-java-jni)
+- [CESU-8](https://en.wikipedia.org/wiki/CESU-8)
+- [UTF-8](https://en.wikipedia.org/wiki/UTF-8)
+- [Emoji Unicode Tables](https://apps.timwhitlock.info/emoji/tables/unicode)
+- [Unicode](https://en.wikipedia.org/wiki/Unicode)
+- [Han unification](https://en.wikipedia.org/wiki/Han_unification)
+- [CJK Unified Ideographs](https://en.wikipedia.org/wiki/CJK_Unified_Ideographs)
+- [Frequently Asked Questions: UTF-8, UTF-16, UTF-32 & BOM](unicode.org/faq/utf_bom.html)
+- [ICU - International Components for Unicode](http://site.icu-project.org/)
+- [Tengwar](https://en.wikipedia.org/wiki/Tengwar)
+- [Klingon alphabets](https://en.wikipedia.org/wiki/Klingon_alphabets)
+
