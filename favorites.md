@@ -10,6 +10,10 @@
 - [C/C++ -- 编程中的内存屏障(Memory Barriers) (2)](http://blog.csdn.net/gugemichael/article/details/8237891)
 - [State Threads 回调终结者](http://coolshell.cn/articles/12012.html)
 
+### 虚函数
+- [C++虚函数表剖析](http://blog.csdn.net/lihao21/article/details/50688337)
+- [C++ 虚函数表解析](http://blog.csdn.net/haoel/article/details/1948051/)
+
 ### 算法
 - [查表法](http://blog.chinaunix.net/uid-10106787-id-3015233.html)
 - [Skip List（跳跃表）原理详解与实现](http://dsqiu.iteye.com/blog/1705530)
