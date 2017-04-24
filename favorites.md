@@ -5,6 +5,9 @@
 - [gcc 优化选项] (https://gcc.gnu.org/onlinedocs/gcc-3.4.6/gcc/Optimize-Options.html#Optimize-Options)
 - [创建一门新的编程语言-Flex&Bison教程-（2）-加减乘除](http://blog.csdn.net/wxdao/article/details/16368811)
 
+### 编译
+- [CMake 入门实战](http://www.hahack.com/codes/cmake/?from=timeline&isappinstalled=0)
+
 ### 多线程
 - [C/C++ -- 编程中的内存屏障(Memory Barriers) (1)](http://blog.csdn.net/gugemichael/article/details/8207519)
 - [C/C++ -- 编程中的内存屏障(Memory Barriers) (2)](http://blog.csdn.net/gugemichael/article/details/8237891)
