@@ -94,3 +94,25 @@ Understanding C by learning assembly](https://www.recurse.com/blog/7-understandi
 
 ### 加密技术
 [那些年我们一起守护的“密”](http://www.freebuf.com/articles/database/130521.html)
+
+### 无锁编程
+http://blog.csdn.net/linux_bug/article/details/48583441
+无锁编程(一) - Double-checked Locking
+
+http://blog.csdn.net/linux_bug/article/details/48653851
+无锁编程(二) - 原子操作
+
+http://blog.csdn.net/linux_bug/article/details/48656907
+无锁编程(三) - 忙等待
+
+http://blog.csdn.net/linux_bug/article/details/48661417
+无锁编程(四) - CAS与ABA问题
+
+http://blog.csdn.net/linux_bug/article/details/48685403
+无锁编程(五) - RCU(Read-Copy-Update)
+
+http://blog.csdn.net/linux_bug/article/details/48686059
+无锁编程(六) - seqlock(顺序锁)
+
+http://blog.csdn.net/linux_bug/article/details/48688071
+无锁编程(七) - 实战
