@@ -1,18 +1,13 @@
+# NewStringUTF
+JNI DETECTED ERROR IN APPLICATION: input is not valid Modified UTF-8: illegal start byte 0xf0'
 # dumpReferenceTables
-```C++
-static jclass vm_class = NULL;
-static jmethodID dump_mid = NULL;
-
-static void dumpReferenceTables() {
-	ScopedJNIEnv spEnv;
-	if (NULL == vm_class) {
-		ScopedLocalRef<jclass> cls(spEnv.get(), spEnv.get()->FindClass("dalvik/system/VMDebug"));
-		vm_class = (jclass)spEnv.get()->NewGlobalRef(cls.get());
-		dump_mid = spEnv.get()->GetStaticMethodID( vm_class, "dumpReferenceTables", "()V" );
-	}
-	spEnv.get()->CallStaticVoidMethod( vm_class, dump_mid );
-}
-
+反射dalvik.system.VMDebug的dumpReferenceTables方法
+```Java
+    /**
+     * Dumps the contents of the VM reference tables (e.g. JNI locals and
+     * globals) to the log file.
+     */
+    public static native void dumpReferenceTables();
 ```
 # addr2line
 Android NDK so crash，定位目标代码使用 arm-linux-androideabi-addr2line
