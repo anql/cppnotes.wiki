@@ -1,5 +1,21 @@
 # NewStringUTF
 JNI DETECTED ERROR IN APPLICATION: input is not valid Modified UTF-8: illegal start byte 0xf0'
+```C++
+static std::u16string UTF8StringToUTF16String(const std::string& string) {
+  return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>{}
+      .from_bytes(string);
+}
+
+ScopedJavaLocalRef<jstring> StringToJavaString(JNIEnv* env,
+                                               const std::string& u8_string) {
+  std::u16string u16_string = UTF8StringToUTF16String(u8_string);
+  auto result = ScopedJavaLocalRef<jstring>(
+      env, env->NewString(reinterpret_cast<const jchar*>(u16_string.data()),
+                          u16_string.length()));
+  ASSERT_NO_EXCEPTION();
+  return result;
+}
+```
 # dumpReferenceTables
 反射dalvik.system.VMDebug的dumpReferenceTables方法
 ```Java
