@@ -1,3 +1,20 @@
+# dumpReferenceTables
+```C++
+static jclass vm_class = NULL;
+static jmethodID dump_mid = NULL;
+
+static void dumpReferenceTables() {
+	ScopedJNIEnv spEnv;
+	if (NULL == vm_class) {
+		ScopedLocalRef<jclass> cls(spEnv.get(), spEnv.get()->FindClass("dalvik/system/VMDebug"));
+		vm_class = (jclass)spEnv.get()->NewGlobalRef(cls.get());
+		dump_mid = spEnv.get()->GetStaticMethodID( vm_class, "dumpReferenceTables", "()V" );
+	}
+	spEnv.get()->CallStaticVoidMethod( vm_class, dump_mid );
+}
+
+```
+# addr2line
 Android NDK so crash，定位目标代码使用 arm-linux-androideabi-addr2line
 命令行位于：
 ```
